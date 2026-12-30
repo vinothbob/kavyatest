@@ -1,0 +1,38 @@
+
+[
+    {
+      "id": 1,
+      "name": "Arun Kumar",
+      "email": "arun@gmail.com",
+      "phone": "9876543210",
+      "course": "Python Full Stack",
+      "fee": 25000,
+      "paid": 15000,
+      "balance": 10000
+    },
+    {
+      "id": 2,
+      "name": "Priya",
+      "email": "priya@gmail.com",
+      "phone": "9876543211",
+      "course": "Data Science",
+      "fee": 30000,
+      "paid": 20000,
+      "balance": 10000
+    },
+    {
+      "id": 3,
+      "name": "Karthik",
+      "email": "karthik@gmail.com",
+      "phone": "9876543212",
+      "course": "Java Full Stack",
+      "fee": 28000,
+      "paid": 10000,
+      "balance": 18000
+    }
+  ]
+
+
+
+
+
